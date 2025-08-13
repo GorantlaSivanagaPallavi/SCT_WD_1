@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Responsive Fixed Navigation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <div class="logo">MySite</div>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="menu-toggle" id="menu-toggle" role="button" aria-expanded="false" aria-label="Toggle navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="section-light">
+      <div class="content">
+        <h1>Welcome to MySite</h1>
+        <p>Your one-stop solution for modern web design and development services.</p>
+      </div>
+    </section>
+
+    <section id="features" class="section-dark">
+      <div class="content">
+        <h2>Our Features</h2>
+        <ul>
+          <li>Responsive & mobile-friendly design</li>
+          <li>Fast loading times</li>
+          <li>SEO optimized structure</li>
+          <li>Easy content management</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="pricing" class="section-light">
+      <div class="content">
+        <h2>Pricing Plans</h2>
+        <p>We offer affordable pricing for businesses of all sizes.</p>
+        <table>
+          <tr><th>Plan</th><th>Price</th></tr>
+          <tr><td>Basic</td><td>$99</td></tr>
+          <tr><td>Pro</td><td>$199</td></tr>
+          <tr><td>Enterprise</td><td>Contact us</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="about" class="section-dark">
+      <div class="content">
+        <h2>About Us</h2>
+        <p>We are a passionate team dedicated to creating engaging and functional websites for our clients worldwide.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section-light">
+      <div class="content">
+        <h2>Contact Us</h2>
+        <form>
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
